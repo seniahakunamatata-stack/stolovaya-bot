@@ -1,11 +1,10 @@
-import os
 import logging
 from telegram import Update
 from telegram.ext import ApplicationBuilder, ContextTypes, MessageHandler, filters
 
-# Берем токен и ID из настроек Render
-BOT_TOKEN = os.environ.get('BOT_TOKEN')
-ADMIN_ID = os.environ.get('ADMIN_ID')
+# ВАШИ ДАННЫЕ
+BOT_TOKEN = "9135312704:AAFUYFwWhFbcsmq2gK1N4oVkr0phJ679Ws0"
+ADMIN_ID = "-1005728365576"
 
 logging.basicConfig(
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
